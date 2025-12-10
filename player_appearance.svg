@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1.0200 1.2880" width="1.0200" height="1.2880">
+  <desc>Generated from player_appearance.json with states {"eye":"center"}</desc>
+  <rect x="0.0800" y="0.1458" width="0.8600" height="0.9400" fill="#ffdfc7" fill-opacity="1.000" />
+  <rect x="0.2262" y="0.5641" width="0.1548" height="0.1410" fill="#ffcec2" fill-opacity="0.725" />
+  <rect x="0.6390" y="0.5641" width="0.1548" height="0.1410" fill="#ffcec2" fill-opacity="0.725" />
+  <rect x="0.3466" y="0.4372" width="0.1204" height="0.1692" fill="#3e4a65" fill-opacity="1.000" />
+  <rect x="0.5530" y="0.4372" width="0.1204" height="0.1692" fill="#3e4a65" fill-opacity="1.000" />
+  <rect x="0.1746" y="1.0576" width="0.3268" height="0.1504" fill="#e29c89" fill-opacity="1.000" />
+  <rect x="0.5186" y="1.0576" width="0.3268" height="0.1504" fill="#e29c89" fill-opacity="1.000" />
+  <rect x="0.0800" y="0.2492" width="0.8600" height="0.1128" fill="#70a4fa" fill-opacity="1.000" />
+  <rect x="0.1230" y="0.0800" width="0.7740" height="0.2444" fill="#96c2ff" fill-opacity="1.000" />
+  <rect x="0.1574" y="0.6440" width="0.7052" height="0.4324" fill="#ffb7a7" fill-opacity="1.000" />
+  <rect x="0.2864" y="1.0294" width="0.4472" height="0.1128" fill="#ffb7a7" fill-opacity="1.000" />
+</svg>

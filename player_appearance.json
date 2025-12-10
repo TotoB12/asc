@@ -1,0 +1,266 @@
+{
+  "name": "spirebound_player",
+  "version": 1,
+  "description": "Visual-only definition of the Spirebound player avatar (no physics).",
+  "palette": {
+    "skin": "#ffdfc7",
+    "body": "#ffb7a7",
+    "hat_main": "#96c2ff",
+    "hat_brim": "#70a4fa",
+    "eye": "#3e4a65",
+    "blush": "#ffcec2b9",
+    "shoe": "#e29c89"
+  },
+  "states": {
+    "eye": {
+      "default": "center",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "head_skin",
+      "type": "rect",
+      "color": "skin",
+      "size": [
+        0.86,
+        0.94
+      ],
+      "position": [
+        0.0,
+        0.06
+      ],
+      "z": -0.03
+    },
+    {
+      "id": "hat_brim",
+      "type": "rect",
+      "color": "hat_brim",
+      "size": [
+        0.86,
+        0.1128
+      ],
+      "position": [
+        0.0,
+        0.3702
+      ],
+      "z": -0.016
+    },
+    {
+      "id": "hat_main",
+      "type": "rect",
+      "color": "hat_main",
+      "size": [
+        0.774,
+        0.2444
+      ],
+      "position": [
+        0.0,
+        0.4736
+      ],
+      "z": -0.015
+    },
+    {
+      "id": "cheek_left",
+      "type": "rect",
+      "color": "blush",
+      "size": [
+        0.1548,
+        0.141
+      ],
+      "position": [
+        -0.2064,
+        0.0412
+      ],
+      "z": -0.02
+    },
+    {
+      "id": "cheek_right",
+      "type": "rect",
+      "color": "blush",
+      "size": [
+        0.1548,
+        0.141
+      ],
+      "position": [
+        0.2064,
+        0.0412
+      ],
+      "z": -0.02
+    },
+    {
+      "id": "eye_center_left",
+      "type": "rect",
+      "color": "eye",
+      "size": [
+        0.1204,
+        0.1692
+      ],
+      "position": [
+        -0.1032,
+        0.154
+      ],
+      "z": -0.02,
+      "states": {
+        "eye": [
+          "center"
+        ]
+      }
+    },
+    {
+      "id": "eye_center_right",
+      "type": "rect",
+      "color": "eye",
+      "size": [
+        0.1204,
+        0.1692
+      ],
+      "position": [
+        0.1032,
+        0.154
+      ],
+      "z": -0.02,
+      "states": {
+        "eye": [
+          "center"
+        ]
+      }
+    },
+    {
+      "id": "eye_right_left",
+      "type": "rect",
+      "color": "eye",
+      "size": [
+        0.1204,
+        0.1692
+      ],
+      "position": [
+        0.0,
+        0.154
+      ],
+      "z": -0.02,
+      "states": {
+        "eye": [
+          "right"
+        ]
+      }
+    },
+    {
+      "id": "eye_right_right",
+      "type": "rect",
+      "color": "eye",
+      "size": [
+        0.1204,
+        0.1692
+      ],
+      "position": [
+        0.2064,
+        0.154
+      ],
+      "z": -0.02,
+      "states": {
+        "eye": [
+          "right"
+        ]
+      }
+    },
+    {
+      "id": "eye_left_left",
+      "type": "rect",
+      "color": "eye",
+      "size": [
+        0.1204,
+        0.1692
+      ],
+      "position": [
+        -0.2064,
+        0.154
+      ],
+      "z": -0.02,
+      "states": {
+        "eye": [
+          "left"
+        ]
+      }
+    },
+    {
+      "id": "eye_left_right",
+      "type": "rect",
+      "color": "eye",
+      "size": [
+        0.1204,
+        0.1692
+      ],
+      "position": [
+        0.0,
+        0.154
+      ],
+      "z": -0.02,
+      "states": {
+        "eye": [
+          "left"
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "type": "rect",
+      "color": "body",
+      "size": [
+        0.7052,
+        0.4324
+      ],
+      "position": [
+        0.0,
+        -0.1844
+      ],
+      "z": -0.01
+    },
+    {
+      "id": "belt",
+      "type": "rect",
+      "color": "body",
+      "size": [
+        0.4472,
+        0.1128
+      ],
+      "position": [
+        0.0,
+        -0.41
+      ],
+      "z": -0.01
+    },
+    {
+      "id": "shoe_left",
+      "type": "rect",
+      "color": "shoe",
+      "size": [
+        0.3268,
+        0.1504
+      ],
+      "position": [
+        -0.172,
+        -0.457
+      ],
+      "z": -0.02
+    },
+    {
+      "id": "shoe_right",
+      "type": "rect",
+      "color": "shoe",
+      "size": [
+        0.3268,
+        0.1504
+      ],
+      "position": [
+        0.172,
+        -0.457
+      ],
+      "z": -0.02
+    }
+  ]
+}
